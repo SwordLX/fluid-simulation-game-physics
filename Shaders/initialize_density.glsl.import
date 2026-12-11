@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://m77gsfixxui1"
+path="res://.godot/imported/initialize_density.glsl-2e3be6449f7f12de841c3099d486202e.res"
+
+[deps]
+
+source_file="res://Shaders/initialize_density.glsl"
+dest_files=["res://.godot/imported/initialize_density.glsl-2e3be6449f7f12de841c3099d486202e.res"]
+
+[params]
+

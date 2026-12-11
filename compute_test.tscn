@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://58rrnpadaon6"]
+
+[ext_resource type="Script" uid="uid://b8hahtyyefihg" path="res://Scripts/compute_test.gd" id="1_up2y5"]
+
+[node name="FluidSimulation" type="Node2D" unique_id=1927547245]
+script = ExtResource("1_up2y5")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=72301854]
+offset_right = 40.0
+offset_bottom = 40.0

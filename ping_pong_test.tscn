@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://xoqykmlpyc6s"]
+
+[ext_resource type="Script" uid="uid://cbf4mxi5fq3ek" path="res://Scripts/ping_pong_test.gd" id="1_o4gm1"]
+
+[node name="ping_pong_test" type="Node2D" unique_id=281872571]
+script = ExtResource("1_o4gm1")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=12330623]
+offset_right = 40.0
+offset_bottom = 40.0

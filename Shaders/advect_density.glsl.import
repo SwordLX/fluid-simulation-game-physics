@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://d4idbessba2hq"
+path="res://.godot/imported/advect_density.glsl-7ef728ffea259392ebe33c5ada2f007c.res"
+
+[deps]
+
+source_file="res://Shaders/advect_density.glsl"
+dest_files=["res://.godot/imported/advect_density.glsl-7ef728ffea259392ebe33c5ada2f007c.res"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://bix77tpis7don"
+path="res://.godot/imported/transport_density.glsl-6ab1dd27ff92bcc6e87a4edbfab10535.res"
+
+[deps]
+
+source_file="res://Shaders/transport_density.glsl"
+dest_files=["res://.godot/imported/transport_density.glsl-6ab1dd27ff92bcc6e87a4edbfab10535.res"]
+
+[params]
+

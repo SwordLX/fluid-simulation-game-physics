@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://c8cijm01y1fol"
+path="res://.godot/imported/vorticity_confinement.glsl-2826921cd7628f8ed9cba43bb17c0696.res"
+
+[deps]
+
+source_file="res://Shaders/vorticity_confinement.glsl"
+dest_files=["res://.godot/imported/vorticity_confinement.glsl-2826921cd7628f8ed9cba43bb17c0696.res"]
+
+[params]
+

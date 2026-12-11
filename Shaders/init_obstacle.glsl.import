@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://dg06vcx5djxwv"
+path="res://.godot/imported/init_obstacle.glsl-b897a261efe5ebf821fdaa817b0682ac.res"
+
+[deps]
+
+source_file="res://Shaders/init_obstacle.glsl"
+dest_files=["res://.godot/imported/init_obstacle.glsl-b897a261efe5ebf821fdaa817b0682ac.res"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://dobgibavp4swf"
+path="res://.godot/imported/inject_fluid.glsl-3d386059234877905befc690bb9aabae.res"
+
+[deps]
+
+source_file="res://Shaders/inject_fluid.glsl"
+dest_files=["res://.godot/imported/inject_fluid.glsl-3d386059234877905befc690bb9aabae.res"]
+
+[params]
+

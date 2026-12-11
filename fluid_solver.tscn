@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://caoiqjmatft5n"]
+
+[ext_resource type="Script" uid="uid://ba6r33f6fthd7" path="res://Scripts/fluid_solver.gd" id="1_0p8g3"]
+[ext_resource type="Script" uid="uid://c7c2boy22dwy0" path="res://Scripts/obstacle_field.gd" id="2_pmp5o"]
+[ext_resource type="RDShaderFile" uid="uid://dg06vcx5djxwv" path="res://Shaders/init_obstacle.glsl" id="3_jy6fh"]
+
+[node name="FluidSolver" type="Node2D" unique_id=1803356130]
+script = ExtResource("1_0p8g3")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1560968166]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ObstacleField" type="Node2D" parent="." unique_id=559423194]
+script = ExtResource("2_pmp5o")
+obstacle_shader_file = ExtResource("3_jy6fh")

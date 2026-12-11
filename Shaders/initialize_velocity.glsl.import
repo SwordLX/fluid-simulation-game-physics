@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://spg5g7j5k0ov"
+path="res://.godot/imported/initialize_velocity.glsl-a160630825692d6e7419b3c98b02beb0.res"
+
+[deps]
+
+source_file="res://Shaders/initialize_velocity.glsl"
+dest_files=["res://.godot/imported/initialize_velocity.glsl-a160630825692d6e7419b3c98b02beb0.res"]
+
+[params]
+

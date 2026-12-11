@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://ctwtwgjf08ik6"
+path="res://.godot/imported/ping_pong.glsl-33f951f8309fb8c0464ce180a3bbe240.res"
+
+[deps]
+
+source_file="res://Shaders/ping_pong.glsl"
+dest_files=["res://.godot/imported/ping_pong.glsl-33f951f8309fb8c0464ce180a3bbe240.res"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://dbo8nhpuoxmvw"
+path="res://.godot/imported/advect_velocity.glsl-973b9d2f149d88a77aae308ac0cead8a.res"
+
+[deps]
+
+source_file="res://Shaders/advect_velocity.glsl"
+dest_files=["res://.godot/imported/advect_velocity.glsl-973b9d2f149d88a77aae308ac0cead8a.res"]
+
+[params]
+
